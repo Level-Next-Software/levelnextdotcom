@@ -60,3 +60,13 @@ scrollButtons.forEach((button) => {
 track.addEventListener('scroll', updateScrollButtons, { passive: true });
 window.addEventListener('resize', updateScrollButtons);
 updateScrollButtons();
+
+// Translucent header once the page is scrolled
+const header = document.querySelector('.site-header');
+
+function updateHeader() {
+  header.classList.toggle('scrolled', window.scrollY > 10);
+}
+
+window.addEventListener('scroll', updateHeader, { passive: true });
+updateHeader();

@@ -83,6 +83,14 @@ a {
   z-index: 10;
   background: rgba(0, 0, 0, .94);
   border-bottom: 1px solid var(--line);
+  transition: background-color .25s;
+}
+
+/* Once the page scrolls, let the content show through, blurred (class set in script.js) */
+.site-header.scrolled {
+  background: rgba(0, 0, 0, .15);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
 }
 
 .header-row {
@@ -723,7 +731,8 @@ footer {
     scroll-behavior: auto;
   }
 
-  .avatar {
+  .avatar,
+  .site-header {
     transition: none;
   }
 }
