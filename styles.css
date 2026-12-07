@@ -341,9 +341,14 @@ section {
   color: var(--muted);
 }
 
-/* App development case study: glow from the other side, to set it apart from the next one */
-.case-app {
+/* Alternate case studies: glow from the other side, to set each apart from its neighbor */
+.case-alt {
   background: linear-gradient(200deg, rgba(0, 120, 212, .22), transparent 55%), var(--alt);
+}
+
+/* Divides this from the case study above, which shares its background color */
+#ai-help {
+  border-top: 1px solid var(--line);
 }
 
 .metrics.metrics-three {
